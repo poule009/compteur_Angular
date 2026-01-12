@@ -12,21 +12,21 @@ export class Counter {
   // incrémenter
   increment() {
     this.value++;
-    this.speak('elhadji malick dite de venir le client numero ' + this.value);
+    this.speak('Client numéro ' + this.value);
   }
 
   // décrémenter
   decrement() {
     if (this.value > 0) {
       this.value--;
-      this.speak('' + this.value);
+      this.speak('Retour au client numéro ' + this.value);
     }
   }
 
   // réinitialiser
   reset() {
     this.value = 0;
-    this.speak('file d\'attente réinitialisée');
+    this.speak('File d\'attente réinitialisée');
   }
 
   // génération de la voix

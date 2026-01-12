@@ -1,45 +1,105 @@
+
+
+body {
+  background: #615f5f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 .card {
-  width: 260px;
-  height: 320px;
+  width: 300px;
+  height: 350px;
   margin: 80px auto;
-  border-radius: 24px;
-  background: #272b30;
-  box-shadow: 15px 15px 30px #1a1d21, -15px -15px 30px #32373d;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  padding: 24px;
-  color: #fff;
-  font-family: sans-serif;
+  padding: 32px;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border: 1px solid #e0e0e0;
+}
+
+.top {
+  font-size: 14px;
+  font-weight: bold;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .value {
-  font-size: 80px;
-  color: #ff165d;
-  text-shadow: 0 0 25px rgba(255,22,93,0.8);
+  font-size: 72px;
+  font-weight: bold;
+  color: #007bff;
+  text-shadow: none;
+}
+
+.label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+  text-align: center;
 }
 
 .actions {
   display: flex;
-  gap: 24px;
+  gap: 16px;
 }
 
 .btn {
-  width: 60px;
-  height: 60px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   border: none;
   cursor: pointer;
-  font-size: 26px;
+  font-size: 24px;
+  font-weight: bold;
   color: #fff;
-  background: #272b30;
-  box-shadow: 8px 8px 16px #1a1d21, -8px -8px 16px #32373d;
+  background: #007bff;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+  transition: all 0.2s ease;
 }
 
-.btn.minus { color: #ff165d; }
-.btn.plus { color: #00c9a7; }
-.btn.reset { color: #888; }
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+}
+
 .btn:active {
-  box-shadow: inset 8px 8px 16px #1a1d21, inset -8px -8px 16px #32373d;
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.btn.minus {
+  background: #dc3545;
+  box-shadow: 0 2px 8px rgba(220, 53, 69, 0.3);
+}
+
+.btn.minus:hover {
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.4);
+}
+
+.btn.reset {
+  background: #000000;
+  box-shadow: 0 2px 8px rgba(108, 117, 125, 0.3);
+}
+
+.btn.reset:hover {
+  box-shadow: 0 4px 12px rgba(108, 117, 125, 0.4);
+}
+
+.btn.plus {
+  background: #2608d1;
+  box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn.plus:hover {
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4);
 }
